@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow,noarchive">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' blob: 'wasm-unsafe-eval'; connect-src 'self'; img-src data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Private Arcade</title><link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{background:#03070c;color:#edf3f6;margin:0;overflow:hidden;font:16px system-ui,"Microsoft YaHei",sans-serif;user-select:none}body,main{display:grid;place-items:center;width:100vw;height:100vh}
+[hidden]{display:none!important}main{position:fixed;background:radial-gradient(ellipse at 60% 110%,#133042,transparent 66%),linear-gradient(135deg,#101d2d,#080e16 74%);z-index:3}
+section{width:min(460px,84vw)}small{font:600 12px Menlo,Consolas,monospace;color:#ffb36b;letter-spacing:.26em}i{display:inline-block;transform:skewX(-17deg);width:6px;height:16px;background:#ffab51;box-shadow:10px -4px #ffab51,20px 0 #ffab51;margin:0 36px -2px 2px}h1{font-size:clamp(28px,5vw,42px);margin:25px 0 12px;letter-spacing:.04em}p{font-size:15px;line-height:1.8;color:#b3c7d3;margin:0 0 26px}aside{height:3px;background:#293744}b{width:0%;display:block;background:#ffab51;height:100%;transition:width .22s}
+form{display:flex;gap:8px}input,button{font-size:15px;padding:14px;border:1px solid #4e6676}input{flex:1;min-width:0;color:#eee;background:#0a141d}button{background:#ffb361;color:#131d26;font-weight:bold;border:0;padding:13px 21px;cursor:pointer}footer{margin-top:30px;font:12px system-ui;color:#90a3b6;letter-spacing:.09em}
+#display{position:relative;width:min(100vw,177.777778vh);aspect-ratio:16/9}canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+</style>
+<script src="launch.js" defer></script>
+</head><body><main id="gate"><section><small><i></i>PRIVATE ARCADE</small>
+<h1 id="title">好友试玩</h1><p id="status" role="status">正在检查邀请链接…</p>
+<aside id="meter"><b id="bar"></b></aside>
+<form hidden id="form" autocomplete="off"><input id="ticket" type="password" autocomplete="off" aria-label="完整邀请链接或密钥" placeholder="粘贴完整邀请链接或密钥" spellcheck="false"><button type="submit">解锁</button></form>
+<footer>电脑浏览器　 /　 键盘与鼠标　 /　 无需登录</footer>
+<noscript>请允许 JavaScript 后刷新。</noscript></section></main>
+<div hidden id="display"><canvas id="scene"></canvas><canvas id="hud" width="1600" height="900"></canvas></div></body></html>
